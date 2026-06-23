@@ -14,7 +14,7 @@ export const styles = StyleSheet.create({
     detailBox: { alignItems: 'center' },
     label: { color: '#bdc3c7', fontSize: 16 },
     value: { color: '#fff', fontWeight: 'bold', fontSize: 17 },
-    forecastContainer: { marginTop: 10 },
+    forecastContainer: { marginTop: 10, marginBottom: 20 },
     forecastTitle: {
         color: '#fff',
         fontSize: 18,

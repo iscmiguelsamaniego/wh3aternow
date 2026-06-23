@@ -1,4 +1,4 @@
-const BACKEND_URL = 'YOUR_API_IP';
+const BACKEND_URL = 'https://wh3aternowbackend.vercel.app/api';
 
 export const fetchWeather = async (city: string) => {
     const today = new Date().toISOString().split('T')[0];
